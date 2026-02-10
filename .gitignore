@@ -28,5 +28,6 @@ Thumbs.db
 build/
 dist/
 
+
 addblob.py
-*./contact_app/photos
+photos/
